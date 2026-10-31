@@ -25,7 +25,7 @@ I make configuration changes with clear reasoning and verify deployment results.
 - **Kyungpook National University · Computer Science and Engineering, Bachelor's Degree** | 2019.03 – 2024.08
 
 ## Certifications
-
+- **[Certified Kubernetes Application Developer (CKAD)](https://www.credly.com/badges/b04d410c-3ce6-431f-bceb-af75123b4c7e/public_url)** | 2026.10
 - **OPIc(English) - IM2** | 2026.10
 - **[Certified Kubernetes Administrator (CKA)](https://www.credly.com/badges/c8a40534-7af9-4cc1-839d-ebb29ba1bb64/public_url)** | 2026.09
 - **SQLD** | 2026.03
