@@ -16,23 +16,28 @@ I make configuration changes with clear reasoning and verify deployment results.
 ## Open Source Contributions
 
 <!-- OSS:START -->
-![Projects](https://img.shields.io/badge/projects-8-0969DA?style=flat-square&logo=github&logoColor=white)
-![Merged PRs](https://img.shields.io/badge/merged_PRs-22-8957E5?style=flat-square)
+![Projects](https://img.shields.io/badge/projects-9-0969DA?style=flat-square&logo=github&logoColor=white)
+![Merged PRs](https://img.shields.io/badge/Merged_PRs-22-8957E5?style=flat-square)
+![Open PRs](https://img.shields.io/badge/Open_PRs-3-238636?style=flat-square)
+![Closed PRs](https://img.shields.io/badge/Closed_PRs-11-DA3633?style=flat-square)
+![Issues](https://img.shields.io/badge/Issues-13-B08800?style=flat-square)
 
 <table>
 <tr>
 <td align="center" valign="top" width="50%">
   <a href="https://github.com/kubernetes/website"><img src="https://github.com/kubernetes.png?size=96" width="48" height="48" alt="kubernetes"/></a><br/>
   <a href="https://github.com/kubernetes/website"><b>kubernetes/website</b></a><br/>
-  <img src="https://img.shields.io/github/stars/kubernetes/website?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/>
-  <a href="https://github.com/kubernetes/website/pulls?q=is%3Apr+author%3ABusanGukbap+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-6-8957E5?style=flat-square" alt="6 merged pull requests"/></a><br/>
+  <img src="https://img.shields.io/github/stars/kubernetes/website?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/><br/>
+  <a href="https://github.com/kubernetes/website/pulls?q=is%3Apr+is%3Amerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Merged_PRs-6-8957E5?style=flat-square" alt="Merged PRs: 6"/></a> <a href="https://github.com/kubernetes/website/pulls?q=is%3Apr+is%3Aopen+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Open_PRs-1-238636?style=flat-square" alt="Open PRs: 1"/></a><br/>
+  <a href="https://github.com/kubernetes/website/pulls?q=is%3Apr+is%3Aclosed+is%3Aunmerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Closed_PRs-1-DA3633?style=flat-square" alt="Closed PRs: 1"/></a> <a href="https://github.com/kubernetes/website/issues?q=is%3Aissue+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Issues-0-B08800?style=flat-square" alt="Issues: 0"/></a><br/>
   <sub>Korean and Japanese documentation</sub>
 </td>
 <td align="center" valign="top" width="50%">
   <a href="https://github.com/helm/helm-www"><img src="https://github.com/helm.png?size=96" width="48" height="48" alt="helm"/></a><br/>
   <a href="https://github.com/helm/helm-www"><b>helm/helm-www</b></a><br/>
-  <img src="https://img.shields.io/github/stars/helm/helm-www?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/>
-  <a href="https://github.com/helm/helm-www/pulls?q=is%3Apr+author%3ABusanGukbap+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-5-8957E5?style=flat-square" alt="5 merged pull requests"/></a><br/>
+  <img src="https://img.shields.io/github/stars/helm/helm-www?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/><br/>
+  <a href="https://github.com/helm/helm-www/pulls?q=is%3Apr+is%3Amerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Merged_PRs-5-8957E5?style=flat-square" alt="Merged PRs: 5"/></a> <a href="https://github.com/helm/helm-www/pulls?q=is%3Apr+is%3Aopen+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Open_PRs-0-238636?style=flat-square" alt="Open PRs: 0"/></a><br/>
+  <a href="https://github.com/helm/helm-www/pulls?q=is%3Apr+is%3Aclosed+is%3Aunmerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Closed_PRs-0-DA3633?style=flat-square" alt="Closed PRs: 0"/></a> <a href="https://github.com/helm/helm-www/issues?q=is%3Aissue+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Issues-0-B08800?style=flat-square" alt="Issues: 0"/></a><br/>
   <sub>Korean documentation and examples</sub>
 </td>
 </tr>
@@ -40,15 +45,17 @@ I make configuration changes with clear reasoning and verify deployment results.
 <td align="center" valign="top" width="50%">
   <a href="https://github.com/docker/docs"><img src="https://github.com/docker.png?size=96" width="48" height="48" alt="docker"/></a><br/>
   <a href="https://github.com/docker/docs"><b>docker/docs</b></a><br/>
-  <img src="https://img.shields.io/github/stars/docker/docs?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/>
-  <a href="https://github.com/docker/docs/pulls?q=is%3Apr+author%3ABusanGukbap+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-1-8957E5?style=flat-square" alt="1 merged pull request"/></a><br/>
+  <img src="https://img.shields.io/github/stars/docker/docs?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/><br/>
+  <a href="https://github.com/docker/docs/pulls?q=is%3Apr+is%3Amerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Merged_PRs-1-8957E5?style=flat-square" alt="Merged PRs: 1"/></a> <a href="https://github.com/docker/docs/pulls?q=is%3Apr+is%3Aopen+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Open_PRs-0-238636?style=flat-square" alt="Open PRs: 0"/></a><br/>
+  <a href="https://github.com/docker/docs/pulls?q=is%3Apr+is%3Aclosed+is%3Aunmerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Closed_PRs-0-DA3633?style=flat-square" alt="Closed PRs: 0"/></a> <a href="https://github.com/docker/docs/issues?q=is%3Aissue+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Issues-0-B08800?style=flat-square" alt="Issues: 0"/></a><br/>
   <sub>Docker Compose documentation</sub>
 </td>
 <td align="center" valign="top" width="50%">
   <a href="https://github.com/legeling/awesome-codex-pet"><img src="https://github.com/legeling.png?size=96" width="48" height="48" alt="legeling"/></a><br/>
   <a href="https://github.com/legeling/awesome-codex-pet"><b>legeling/awesome-codex-pet</b></a><br/>
-  <img src="https://img.shields.io/github/stars/legeling/awesome-codex-pet?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/>
-  <a href="https://github.com/legeling/awesome-codex-pet/pulls?q=is%3Apr+author%3ABusanGukbap+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-4-8957E5?style=flat-square" alt="4 merged pull requests"/></a><br/>
+  <img src="https://img.shields.io/github/stars/legeling/awesome-codex-pet?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/><br/>
+  <a href="https://github.com/legeling/awesome-codex-pet/pulls?q=is%3Apr+is%3Amerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Merged_PRs-4-8957E5?style=flat-square" alt="Merged PRs: 4"/></a> <a href="https://github.com/legeling/awesome-codex-pet/pulls?q=is%3Apr+is%3Aopen+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Open_PRs-0-238636?style=flat-square" alt="Open PRs: 0"/></a><br/>
+  <a href="https://github.com/legeling/awesome-codex-pet/pulls?q=is%3Apr+is%3Aclosed+is%3Aunmerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Closed_PRs-0-DA3633?style=flat-square" alt="Closed PRs: 0"/></a> <a href="https://github.com/legeling/awesome-codex-pet/issues?q=is%3Aissue+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Issues-1-B08800?style=flat-square" alt="Issues: 1"/></a><br/>
   <sub>CLI validation, localization, and pet assets</sub>
 </td>
 </tr>
@@ -56,37 +63,53 @@ I make configuration changes with clear reasoning and verify deployment results.
 <td align="center" valign="top" width="50%">
   <a href="https://github.com/nexu-io/open-design"><img src="https://github.com/nexu-io.png?size=96" width="48" height="48" alt="nexu-io"/></a><br/>
   <a href="https://github.com/nexu-io/open-design"><b>nexu-io/open-design</b></a><br/>
-  <img src="https://img.shields.io/github/stars/nexu-io/open-design?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/>
-  <a href="https://github.com/nexu-io/open-design/pulls?q=is%3Apr+author%3ABusanGukbap+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-3-8957E5?style=flat-square" alt="3 merged pull requests"/></a><br/>
+  <img src="https://img.shields.io/github/stars/nexu-io/open-design?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/><br/>
+  <a href="https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Amerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Merged_PRs-3-8957E5?style=flat-square" alt="Merged PRs: 3"/></a> <a href="https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Aopen+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Open_PRs-0-238636?style=flat-square" alt="Open PRs: 0"/></a><br/>
+  <a href="https://github.com/nexu-io/open-design/pulls?q=is%3Apr+is%3Aclosed+is%3Aunmerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Closed_PRs-0-DA3633?style=flat-square" alt="Closed PRs: 0"/></a> <a href="https://github.com/nexu-io/open-design/issues?q=is%3Aissue+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Issues-0-B08800?style=flat-square" alt="Issues: 0"/></a><br/>
   <sub>MCP integration and localization</sub>
 </td>
 <td align="center" valign="top" width="50%">
   <a href="https://github.com/saadkamal/opensky"><img src="https://github.com/saadkamal.png?size=96" width="48" height="48" alt="saadkamal"/></a><br/>
   <a href="https://github.com/saadkamal/opensky"><b>saadkamal/opensky</b></a><br/>
-  <img src="https://img.shields.io/github/stars/saadkamal/opensky?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/>
-  <a href="https://github.com/saadkamal/opensky/pulls?q=is%3Apr+author%3ABusanGukbap+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-1-8957E5?style=flat-square" alt="1 merged pull request"/></a><br/>
-  <sub>Windows keyboard detection</sub>
+  <img src="https://img.shields.io/github/stars/saadkamal/opensky?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/><br/>
+  <a href="https://github.com/saadkamal/opensky/pulls?q=is%3Apr+is%3Amerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Merged_PRs-1-8957E5?style=flat-square" alt="Merged PRs: 1"/></a> <a href="https://github.com/saadkamal/opensky/pulls?q=is%3Apr+is%3Aopen+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Open_PRs-2-238636?style=flat-square" alt="Open PRs: 2"/></a><br/>
+  <a href="https://github.com/saadkamal/opensky/pulls?q=is%3Apr+is%3Aclosed+is%3Aunmerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Closed_PRs-10-DA3633?style=flat-square" alt="Closed PRs: 10"/></a> <a href="https://github.com/saadkamal/opensky/issues?q=is%3Aissue+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Issues-11-B08800?style=flat-square" alt="Issues: 11"/></a><br/>
+  <sub>Windows bug reports, fixes, and localization</sub>
 </td>
 </tr>
 <tr>
 <td align="center" valign="top" width="50%">
   <a href="https://github.com/tt-a1i/archify"><img src="https://github.com/tt-a1i.png?size=96" width="48" height="48" alt="tt-a1i"/></a><br/>
   <a href="https://github.com/tt-a1i/archify"><b>tt-a1i/archify</b></a><br/>
-  <img src="https://img.shields.io/github/stars/tt-a1i/archify?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/>
-  <a href="https://github.com/tt-a1i/archify/pulls?q=is%3Apr+author%3ABusanGukbap+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-1-8957E5?style=flat-square" alt="1 merged pull request"/></a><br/>
+  <img src="https://img.shields.io/github/stars/tt-a1i/archify?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/><br/>
+  <a href="https://github.com/tt-a1i/archify/pulls?q=is%3Apr+is%3Amerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Merged_PRs-1-8957E5?style=flat-square" alt="Merged PRs: 1"/></a> <a href="https://github.com/tt-a1i/archify/pulls?q=is%3Apr+is%3Aopen+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Open_PRs-0-238636?style=flat-square" alt="Open PRs: 0"/></a><br/>
+  <a href="https://github.com/tt-a1i/archify/pulls?q=is%3Apr+is%3Aclosed+is%3Aunmerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Closed_PRs-0-DA3633?style=flat-square" alt="Closed PRs: 0"/></a> <a href="https://github.com/tt-a1i/archify/issues?q=is%3Aissue+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Issues-0-B08800?style=flat-square" alt="Issues: 0"/></a><br/>
   <sub>Korean documentation</sub>
 </td>
 <td align="center" valign="top" width="50%">
   <a href="https://github.com/oblien/openship"><img src="https://github.com/oblien.png?size=96" width="48" height="48" alt="oblien"/></a><br/>
   <a href="https://github.com/oblien/openship"><b>oblien/openship</b></a><br/>
-  <img src="https://img.shields.io/github/stars/oblien/openship?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/>
-  <a href="https://github.com/oblien/openship/pulls?q=is%3Apr+author%3ABusanGukbap+is%3Amerged"><img src="https://img.shields.io/badge/merged_PRs-1-8957E5?style=flat-square" alt="1 merged pull request"/></a><br/>
+  <img src="https://img.shields.io/github/stars/oblien/openship?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/><br/>
+  <a href="https://github.com/oblien/openship/pulls?q=is%3Apr+is%3Amerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Merged_PRs-1-8957E5?style=flat-square" alt="Merged PRs: 1"/></a> <a href="https://github.com/oblien/openship/pulls?q=is%3Apr+is%3Aopen+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Open_PRs-0-238636?style=flat-square" alt="Open PRs: 0"/></a><br/>
+  <a href="https://github.com/oblien/openship/pulls?q=is%3Apr+is%3Aclosed+is%3Aunmerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Closed_PRs-0-DA3633?style=flat-square" alt="Closed PRs: 0"/></a> <a href="https://github.com/oblien/openship/issues?q=is%3Aissue+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Issues-0-B08800?style=flat-square" alt="Issues: 0"/></a><br/>
   <sub>Korean documentation</sub>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
+  <a href="https://github.com/stablyai/orca"><img src="https://github.com/stablyai.png?size=96" width="48" height="48" alt="stablyai"/></a><br/>
+  <a href="https://github.com/stablyai/orca"><b>stablyai/orca</b></a><br/>
+  <img src="https://img.shields.io/github/stars/stablyai/orca?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/><br/>
+  <a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Merged_PRs-0-8957E5?style=flat-square" alt="Merged PRs: 0"/></a> <a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Aopen+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Open_PRs-0-238636?style=flat-square" alt="Open PRs: 0"/></a><br/>
+  <a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Aclosed+is%3Aunmerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Closed_PRs-0-DA3633?style=flat-square" alt="Closed PRs: 0"/></a> <a href="https://github.com/stablyai/orca/issues?q=is%3Aissue+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Issues-1-B08800?style=flat-square" alt="Issues: 1"/></a><br/>
+  <sub>Windows Codex model picker issue</sub>
 </td>
 </tr>
 </table>
 
-<sub>PR counts are refreshed daily. Click a merged PR badge to browse the contributions.</sub>
+<sub>Closed PRs exclude merged PRs. Issues include both open and closed reports. Click a badge to browse the corresponding contributions.</sub>
+<br/>
+<sub><a href="https://github.com/BusanGukbap/BusanGukbap/actions/workflows/update-contributions.yml">Refresh manually</a></sub>
 <!-- OSS:END -->
 
 ## Experience

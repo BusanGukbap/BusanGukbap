@@ -1,5 +1,5 @@
 """Refresh the public open-source contribution cards in the profile README."""
-from collections import Counter
+from collections import Counter, defaultdict
 from html import escape
 import json
 import os
@@ -36,10 +36,17 @@ PROJECT_LABELS = {
     "docker/docs": "Docker Compose documentation",
     "legeling/awesome-codex-pet": "CLI validation, localization, and pet assets",
     "nexu-io/open-design": "MCP integration and localization",
-    "saadkamal/opensky": "Windows keyboard detection",
+    "saadkamal/opensky": "Windows bug reports, fixes, and localization",
     "tt-a1i/archify": "Korean documentation",
     "oblien/openship": "Korean documentation",
+    "stablyai/orca": "Windows Codex model picker issue",
 }
+METRICS = (
+    ("merged", "Merged PRs", "8957E5", "pulls", "is:pr is:merged"),
+    ("open", "Open PRs", "238636", "pulls", "is:pr is:open"),
+    ("closed", "Closed PRs", "DA3633", "pulls", "is:pr is:closed is:unmerged"),
+    ("issues", "Issues", "B08800", "issues", "is:issue"),
+)
 START = "<!-- OSS:START -->"
 END = "<!-- OSS:END -->"
 README = Path(__file__).resolve().parents[1] / "README.md"
@@ -67,9 +74,9 @@ def api_json(path, params=None):
         return json.load(response)
 
 
-def merged_pr_counts():
-    query = " ".join(("is:pr", "is:merged", "is:public", f"author:{USERNAME}", *EXCLUDED))
-    counts = Counter()
+def search_items(kind):
+    query = " ".join((f"is:{kind}", "is:public", f"author:{USERNAME}", *EXCLUDED))
+    items = []
     seen = set()
     expected = None
     for page in range(1, 11):
@@ -84,19 +91,32 @@ def merged_pr_counts():
             raise RuntimeError("GitHub search limit exceeded; split the query by date.")
         for item in result["items"]:
             if item["id"] in seen:
-                raise RuntimeError("Duplicate PR returned by GitHub search.")
+                raise RuntimeError("Duplicate contribution returned by GitHub search.")
             seen.add(item["id"])
-            repo = item["repository_url"].split("/repos/", 1)[1]
-            counts[repo] += 1
+            items.append(item)
         if len(seen) == expected:
-            return counts
-    raise RuntimeError("GitHub search returned fewer PRs than expected.")
+            return items
+    raise RuntimeError("GitHub search returned fewer contributions than expected.")
+
+
+def contribution_counts():
+    counts = defaultdict(Counter)
+    for item in search_items("pr"):
+        repo = item["repository_url"].split("/repos/", 1)[1]
+        state = "merged" if item["pull_request"]["merged_at"] else item["state"]
+        if state not in ("merged", "open", "closed"):
+            raise RuntimeError(f"Unexpected pull request state: {state}")
+        counts[repo][state] += 1
+    for item in search_items("issue"):
+        repo = item["repository_url"].split("/repos/", 1)[1]
+        counts[repo]["issues"] += 1
+    return counts
 
 
 def qualifying_projects(counts):
     projects = []
     featured_order = {name: index for index, name in enumerate(PROJECT_LABELS)}
-    for name, count in counts.items():
+    for name, metrics in counts.items():
         repo = api_json("/repos/" + quote(name, safe="/"))
         license_id = (repo.get("license") or {}).get("spdx_id")
         if repo["private"] or repo["fork"] or license_id not in LICENSES:
@@ -106,44 +126,70 @@ def qualifying_projects(counts):
         label = " ".join(label.split())
         if len(label) > 110:
             label = label[:107].rstrip() + "..."
-        projects.append((full_name, count, label))
+        projects.append((full_name, metrics, label))
     projects.sort(key=lambda project: (
-        featured_order.get(project[0], len(featured_order)), -project[1], project[0].lower()
+        featured_order.get(project[0], len(featured_order)),
+        -sum(project[1].values()),
+        project[0].lower(),
     ))
     return projects
 
 
+def badge_url(label, count, color):
+    return f"https://img.shields.io/badge/{label.replace(' ', '_')}-{count}-{color}?style=flat-square"
+
+
+def metric_badge(base, metrics, metric):
+    key, label, color, endpoint, qualifiers = metric
+    count = metrics[key]
+    query = urlencode({"q": f"{qualifiers} author:{USERNAME}"})
+    return f'<a href="{base}/{endpoint}?{query}"><img src="{badge_url(label, count, color)}" alt="{label}: {count}"/></a>'
+
+
 def project_card(project):
-    name, count, description = project
+    name, metrics, description = project
     owner = name.split("/", 1)[0]
     base = f"https://github.com/{name}"
-    query = f"is%3Apr+author%3A{USERNAME}+is%3Amerged"
-    plural = "" if count == 1 else "s"
+    badges = [metric_badge(base, metrics, metric) for metric in METRICS]
     return f"""<td align="center" valign="top" width="50%">
   <a href="{base}"><img src="https://github.com/{owner}.png?size=96" width="48" height="48" alt="{owner}"/></a><br/>
   <a href="{base}"><b>{name}</b></a><br/>
-  <img src="https://img.shields.io/github/stars/{name}?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/>
-  <a href="{base}/pulls?q={query}"><img src="https://img.shields.io/badge/merged_PRs-{count}-8957E5?style=flat-square" alt="{count} merged pull request{plural}"/></a><br/>
+  <img src="https://img.shields.io/github/stars/{name}?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/><br/>
+  {' '.join(badges[:2])}<br/>
+  {' '.join(badges[2:])}<br/>
   <sub>{escape(description)}</sub>
 </td>"""
+
+
+def total_metrics(projects):
+    totals = Counter()
+    for _, metrics, _ in projects:
+        totals.update(metrics)
+    return totals
 
 
 def render(projects):
     if not projects:
         raise RuntimeError("No qualifying projects returned; preserving the existing README.")
-    total = sum(count for _, count, _ in projects)
+    totals = total_metrics(projects)
+    summary = "\n".join(
+        f"![{label}]({badge_url(label, totals[key], color)})"
+        for key, label, color, _, _ in METRICS
+    )
     cards = [project_card(project) for project in projects]
     rows = ["<tr>\n" + "\n".join(cards[i:i + 2]) + "\n</tr>" for i in range(0, len(cards), 2)]
     table = "\n".join(rows)
     return f"""
 ![Projects](https://img.shields.io/badge/projects-{len(projects)}-0969DA?style=flat-square&logo=github&logoColor=white)
-![Merged PRs](https://img.shields.io/badge/merged_PRs-{total}-8957E5?style=flat-square)
+{summary}
 
 <table>
 {table}
 </table>
 
-<sub>PR counts are refreshed daily. Click a merged PR badge to browse the contributions.</sub>
+<sub>Closed PRs exclude merged PRs. Issues include both open and closed reports. Click a badge to browse the corresponding contributions.</sub>
+<br/>
+<sub><a href="https://github.com/{USERNAME}/{USERNAME}/actions/workflows/update-contributions.yml">Refresh manually</a></sub>
 """
 
 
@@ -163,10 +209,11 @@ def update_readme(path, projects):
 
 
 def main():
-    projects = qualifying_projects(merged_pr_counts())
+    projects = qualifying_projects(contribution_counts())
     changed = update_readme(README, projects)
-    total = sum(count for _, count, _ in projects)
-    print(f"Found {len(projects)} public projects and {total} merged PRs. README changed: {changed}")
+    totals = total_metrics(projects)
+    summary = ", ".join(f"{label}: {totals[key]}" for key, label, *_ in METRICS)
+    print(f"Found {len(projects)} public projects ({summary}). README changed: {changed}")
 
 
 if __name__ == "__main__":
