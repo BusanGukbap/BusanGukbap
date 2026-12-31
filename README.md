@@ -18,9 +18,9 @@ I make configuration changes with clear reasoning and verify deployment results.
 <!-- OSS:START -->
 ![Projects](https://img.shields.io/badge/projects-9-0969DA?style=flat-square&logo=github&logoColor=white)
 ![Merged PRs](https://img.shields.io/badge/Merged_PRs-22-8957E5?style=flat-square)
-![Open PRs](https://img.shields.io/badge/Open_PRs-3-238636?style=flat-square)
+![Open PRs](https://img.shields.io/badge/Open_PRs-7-238636?style=flat-square)
 ![Closed PRs](https://img.shields.io/badge/Closed_PRs-11-DA3633?style=flat-square)
-![Issues](https://img.shields.io/badge/Issues-13-B08800?style=flat-square)
+![Issues](https://img.shields.io/badge/Issues-17-B08800?style=flat-square)
 
 <table>
 <tr>
@@ -72,8 +72,8 @@ I make configuration changes with clear reasoning and verify deployment results.
   <a href="https://github.com/saadkamal/opensky"><img src="https://github.com/saadkamal.png?size=96" width="48" height="48" alt="saadkamal"/></a><br/>
   <a href="https://github.com/saadkamal/opensky"><b>saadkamal/opensky</b></a><br/>
   <img src="https://img.shields.io/github/stars/saadkamal/opensky?style=flat-square&label=stars&color=E3B341" alt="GitHub stars"/><br/>
-  <a href="https://github.com/saadkamal/opensky/pulls?q=is%3Apr+is%3Amerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Merged_PRs-1-8957E5?style=flat-square" alt="Merged PRs: 1"/></a> <a href="https://github.com/saadkamal/opensky/pulls?q=is%3Apr+is%3Aopen+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Open_PRs-2-238636?style=flat-square" alt="Open PRs: 2"/></a><br/>
-  <a href="https://github.com/saadkamal/opensky/pulls?q=is%3Apr+is%3Aclosed+is%3Aunmerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Closed_PRs-10-DA3633?style=flat-square" alt="Closed PRs: 10"/></a> <a href="https://github.com/saadkamal/opensky/issues?q=is%3Aissue+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Issues-11-B08800?style=flat-square" alt="Issues: 11"/></a><br/>
+  <a href="https://github.com/saadkamal/opensky/pulls?q=is%3Apr+is%3Amerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Merged_PRs-1-8957E5?style=flat-square" alt="Merged PRs: 1"/></a> <a href="https://github.com/saadkamal/opensky/pulls?q=is%3Apr+is%3Aopen+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Open_PRs-6-238636?style=flat-square" alt="Open PRs: 6"/></a><br/>
+  <a href="https://github.com/saadkamal/opensky/pulls?q=is%3Apr+is%3Aclosed+is%3Aunmerged+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Closed_PRs-10-DA3633?style=flat-square" alt="Closed PRs: 10"/></a> <a href="https://github.com/saadkamal/opensky/issues?q=is%3Aissue+author%3ABusanGukbap"><img src="https://img.shields.io/badge/Issues-15-B08800?style=flat-square" alt="Issues: 15"/></a><br/>
   <sub>Windows bug reports, fixes, and localization</sub>
 </td>
 </tr>
